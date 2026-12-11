@@ -15,5 +15,8 @@ export default defineConfig({
     "/writing": "/blog/",
     "/blog/embodied-conversations-values-and-form": "/gatherings/embodied-conversations/",
     "/writing/[slug]": "/blog/[slug]",
+    // Emails link the forum here, never hylo.com directly: hylo.com is on the
+    // SURBL spam blocklist (-4.2 on mail-tester, 2026-12-11). Same URL as links.forum.
+    "/forum": "https://www.hylo.com/groups/cscsc/join/FfOYDYCOfG",
   },
 });
