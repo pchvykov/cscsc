@@ -1,16 +1,70 @@
 ---
 title: "Embodied Conversations"
 path: "/gatherings/embodied-conversations/"
-description: "A feeling-first reading group: how the sessions run, the values that guide them, and the themes we explore."
+description: "How our calls and reading groups run - a short seed, then 'drops and ripples' discussion - and what to prepare if you are our speaker."
 notion_id: "389d8cae-0cfe-8095-9106-e200398bcc5e"
 notion_edited: "2026-06-25"
 ---
 
-## The Aim
+<div class="standfirst">
 
-We are essentially just trying to experiment with different methods of inquiry; by ‘different’ we mean different than some traditional academic forms or atmospheres many of us have been exposed to, which can sometimes feel too uptight, rigid, or clenched into certainty. The aim then is not to be right, or to arrive at the right opinion, but to move through something together and attend to what it opens. In this respect, it is also not just about ‘thinking differently’ but about ‘doing things differently’.
+Our calls and reading groups are conversations about ideas, held a bit like a meditation. A speaker offers a short seed, then it falls into the group like rain on a pond - short shares, silence between them - and we see what ripples.
 
-Keeping this in mind, the form is deliberately flexible. Below we have provided an anchor schedule (which is more or less a reading group that focuses on one article) but if people would like to experiment with their own formats and ways of doing dialogue this is welcome.
+</div>
+
+<section class="panel">
+
+## At a glance
+
+About 90 minutes, online.
+
+- **Arrive** (5 min) - a minute or two of settling practice, into the body and into the curiosity that brought us here. Then a quick hello: your name and where you're calling from.
+- **First seed** (5-10 min) - the speaker sets the scene: how they came to this work, and its core picture or finding. Enough to catch up anyone who hasn't read.
+- **Drops and ripples** (10-15 min) - open discussion in short shares, with the rules below.
+- **More seeds, more ripples** (2-4 rounds) - the speaker brings the next piece, a concept or a result or a question, and we circle it again. Where the discussion goes decides which seed comes next.
+- **Close** (5 min) - one word or one line each on what you're leaving with, and a moment of quiet.
+
+**The discussion rules, in one breath:** share about three sentences (15-30 seconds) · let it land, silence is welcome · raise your hand to go next, or just speak if no one is · honor the gap: feel the urge to correct before acting on it · assume the most interesting version of what you heard · no arguments from authority, no thinking out loud.
+
+</section>
+
+<section class="panel">
+
+## For speakers
+
+Thank you for coming! You are not giving a talk so much as seeding a conversation. What helps most:
+
+- **Bring 2-4 seeds rather than one talk.** The first (5-10 min) is context: how you got here and the main picture. The others are 3-5 minutes each - a concrete example or result, a little theory, and an open question left hanging. We go back and forth between your seeds and the group.
+- **Slides are optional.** A few slides you can jump between as topics come up work well; so does a short text and no slides at all. You don't need to cover everything - what's left out tends to come up in discussion.
+- **Lead with what's alive for you** - what struck you, what puzzles you, what you're unsure of. That gives the group the most to work with.
+- **Join the circle.** In the discussion you are one of us, with the same short shares. If someone asks you to say more, take a minute.
+- **We hold the container.** The host opens with a short practice, explains the format, keeps time, and calls a pause if things turn into a debate. You only bring the material.
+- **Before the call, send us** a title, two or three lines on what you'll bring (for the announcement), and a link to the paper or text, if there is one. Reading it is optional for others, so the first seed carries them.
+- **Recording.** We usually record the call and post it on our YouTube channel - tell us if you'd rather we didn't.
+
+</section>
+
+## Drops and ripples, in more detail
+
+Picture the branches after a rain: drops fall one at a time onto a pond, each sends out its rings, and the surface settles before the next one. That is the rhythm we aim for - closer to a Quaker meeting about an idea than a seminar Q&A. Short shares take the pressure off having to speak, and the silence leaves room for what was said to sink in.
+
+**Offer a drop, not your thinking in progress.** One idea in about three sentences. If others want more, they can ask you to say more.
+
+**Let it land.** The silence between shares is part of the conversation. Settle into it rather than filling it.
+
+**Raise your hand to go next** (in a room: one finger for next, two for after that). It lets you listen fully instead of waiting for an opening. If nobody is speaking, just speak.
+
+**Honor the gap.** When something sounds wrong and the urge to correct it rises, feel that tension for a moment first - the discomfort is part of the practice. Then respond, if it's still there.
+
+**Assume the most interesting form of what you heard.** It is on the listener to find what's worth learning in it, rather than "I already know this".
+
+**No arguments from authority.** "As Newton said" carries no weight here, since not everyone trusts the same authorities. Say why it makes sense to you.
+
+If the conversation slips into back-and-forth debate, the host may call a minute of quiet to reset. The format grew out of "conceptual circling" (circling, applied to intellectual discussion); we first ran it at our [CCS26 satellite](/gatherings/ccs26-satellite/) in October 2026, and have used it on our calls since.
+
+## Why we do it this way
+
+We are experimenting with ways of inquiry that feel less uptight, rigid or clenched into certainty than many academic settings. The aim is not to be right, or to arrive at the right opinion, but to move through something together and attend to what it opens - doing things differently, as well as thinking differently. The format stays open to that experiment too: if you'd like to try another practice or way of doing dialogue, tell us.
 
 ## Values
 
@@ -21,22 +75,6 @@ Three values that guide the sessions:
 **Care** The session is something we are *in* together, not a series of individual performances. Care means listening as much as we speak, building on what others offer, and feeling for the whole rather than only our own thread. Related to this, basic kindness and respect for others is absolutely required.
 
 **Curiosity** Curiosity keeps us both humble and open to learning new things.
-
-## Anchor Schedule
-
-Since people are free to suggest their own practices and methods for inquiry, we have this as an anchor schedule but people are more than welcome to reach out and propose new formats to switch things up.
-
-| Time | | Aim | Format |
-|---|---|---|---|
-| **11:00 – 11:05** | *Coming together* | Arriving, settling, letting everyone land in the space. | Hello! |
-| **11:05 – 11:10** | *Settling practice* | A brief meditation to drop out of the day and into the body. | Guided meditation or practice from someone in the group |
-| **11:10 – 11:20** | *Check-in* | Where we're coming from, how we're feeling and becoming present to one another. More so life-related things. | Popcorn style; sometimes a prompt, other times just saying how we are feeling |
-| **11:20 – 11:25** | *Introducing the article/symbol* | Whoever chose the piece says a few words on what they brought and why. | Just the person who chose the article |
-| **11:25 – 11:35** | *Brief initial comments* | Everyone provides initial a reflections on what stands out | Popcorn style; 1 min max, 1 word min |
-| **11:35 – 11:45** | *Breakout pairs* | Splitting off to go deeper with one or two others. | Breakout rooms; discuss as you wish |
-| **11:45 – 11:55** | *Sharing pearls* | Back in the full circle, identifying threads the came up | Flowing style (everybody shares one pearl, no specific order) |
-| **11:55 – 12:20** | *Group discussion* | Open conversation following what's alive, then a brief closing round to land the session. | Flowing style (anyone can speak at any time) |
-| **12:20- 12:30** | *Check-out* | Reflecting on the session and how we’re leaving. | Popcorn style |
 
 ## Themes We're Drawn To
 
@@ -51,4 +89,4 @@ Any contributions are welcome here, but a few currents run through this communit
 
 ## Logistics and details
 
-Sessions are online, every two weeks. Dates and the joining link go out with our email updates.
+Sessions are online, about 90 minutes. Dates and the joining link go out with our email updates - see [Calls and reading groups](/gatherings/calls/) for what's coming up and past recordings.
