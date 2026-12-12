@@ -17,7 +17,7 @@ We are an emerging research community studying how complexity science and contem
 
 [See our vision animation](/vision/) | [**Watch CSCSC25 Recordings**](https://www.youtube.com/@complexity.contemplation/streams)
 
-JOIN US! [Add your email here for updates](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105) on our online discussions and events
+JOIN US! [Add your email here for updates](/join/#signup) on our online discussions and events
 
 </section>
 
@@ -27,7 +27,7 @@ JOIN US! [Add your email here for updates](https://cscsc.notion.site/286d8cae0cf
 |---|---|---|---|
 | [Core questions](/research/questions/) | [Honest Science Workshop](/gatherings/honest-science-2026/) | [Research Centers](/resources/centers/) | [CSCSC25 Conference](/gatherings/cscsc25/) |
 | [Learning center](/learn/) | [Work Alive Retreat](/gatherings/work-alive-2026/) | [Funding Opportunities](/resources/funding/) | [Practice Menu](/learn/practices/) |
-| [Research Programs](/research/) | [Complex Systems and Contemplative Studies @ CCS26](/gatherings/ccs26-satellite/) | [Publication Outlets](/resources/outlets/) | [Get email updates](https://www.notion.so/286d8cae0cfe8031833ac1a301824aa0) <br>[Join our forum](https://www.hylo.com/groups/cscsc/join/FfOYDYCOfG) |
+| [Research Programs](/research/) | [Complex Systems and Contemplative Studies @ CCS26](/gatherings/ccs26-satellite/) | [Publication Outlets](/resources/outlets/) | [Get email updates](/join/#signup) <br>[Join our forum](https://www.hylo.com/groups/cscsc/join/FfOYDYCOfG) |
 
 ---
 
@@ -40,7 +40,7 @@ JOIN US! [Add your email here for updates](https://cscsc.notion.site/286d8cae0cf
 
 <aside class="note">
 
-[**Add your email**](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105)
+[**Add your email**](/join/#signup)
 
 for monthly updates on conferences, publications, and research opportunities
 

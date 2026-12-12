@@ -12,7 +12,7 @@ icon: "📝"
 
 <aside class="note">
 
-[**Stay in touch**](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105)
+[**Stay in touch**](/join/#signup)
 
 for updates on new posts, conferences, publications, and research opportunities
 

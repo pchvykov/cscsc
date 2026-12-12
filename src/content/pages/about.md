@@ -177,7 +177,7 @@ Whether you're a complexity researcher curious about contemplative dimensions, a
 
 > *"The challenge we propose is to develop a research program that is rigorous and meaningful according to the standards of each domain, and can lay the ground for concrete applications in physical- or psycho-technologies."*
 
-[**Stay in touch**](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105)
+[**Stay in touch**](/join/#signup)
 
 </section>
 

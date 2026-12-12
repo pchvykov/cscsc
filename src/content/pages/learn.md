@@ -102,7 +102,7 @@ A deeper, more technical conversation with Francis Heylighen — consciousness, 
 
 <div class="card-box">
 
-[**Stay in touch**](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105) *for updates*
+[**Stay in touch**](/join/#signup) *for updates*
 
 </div>
 

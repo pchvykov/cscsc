@@ -43,7 +43,7 @@ Attendance is through the main CCS26 conference registration, at a reduced rate 
 
 </div>
 
-[Join the CSCSC mailing list](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0) to be notified of updates on this and related events.
+[Join the CSCSC mailing list](/join/#signup) to be notified of updates on this and related events.
 
 </aside>
 

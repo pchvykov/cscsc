@@ -123,7 +123,7 @@ From this conference, we are developing:
 
 **Join the Community**
 
-- [Stay in touch](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105)
+- [Stay in touch](/join/#signup)
 - Browse [Funding Opportunities](/resources/funding/) and [Research Centers](/resources/centers/)
 - Explore our [Practice Menu](/learn/practices/) and [Our Language](/learn/glossary/)
 

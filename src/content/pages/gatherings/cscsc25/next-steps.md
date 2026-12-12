@@ -26,7 +26,7 @@ One-on-one connections with people you resonate with are the best way to:
 - Build collaborations
 - Create excitement for the contemplative practice of research we all share
 
-Join our newsletter to access the Members Directory: [Stay in touch](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105)
+Join our newsletter to access the Members Directory: [Stay in touch](/join/#signup)
 
 </section>
 
@@ -112,7 +112,7 @@ Join our newsletter to access the Members Directory: [Stay in touch](https://csc
 
 ## Stay Engaged
 
-- **Join the conversation:** [Stay in touch](https://cscsc.notion.site/286d8cae0cfe8031833ac1a301824aa0?pvs=105)
+- **Join the conversation:** [Stay in touch](/join/#signup)
 - **Share ideas:** Email [cscs.conference@gmail.com](mailto:cscs.conference@gmail.com)
 
 </section>

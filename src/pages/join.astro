@@ -8,7 +8,7 @@ import { links } from "../data/site";
       <span class="k">Stay in touch</span>
       <h2>Email updates</h2>
       <p>Updates on our online discussions and events, conferences, publications, and research opportunities.</p>
-      <a class="btn solid" href={links.emailSignup}>Add your email</a>
+      <a class="btn solid" href="#signup">Add your email</a>
     </article>
     <article class="join-card">
       <span class="k">Any time</span>
@@ -25,15 +25,31 @@ import { links } from "../data/site";
     </article>
   </div>
 
+  <section class="block signup" id="signup">
+    <div class="sender-form-field" data-sender-form-id="4bf0dcd136458552hYI"></div>
+    <noscript><p><a href="https://stats.sender.net/forms/e0gqjy/view">Open the sign-up form</a></p></noscript>
+  </section>
+
   <section class="block prose">
     <h2>Taking part more</h2>
     <p>Write for the blog: see <a href="/blog/#contribute">contributing to the blog</a>. To host a call, propose a reading group or a working group, or bring us to your institution, <a href="#" class="mail" data-u="cscs.conference" data-d="gmail.com">write to us</a>.</p>
   </section>
 </Page>
+<script is:inline>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () { (s[er].q = s[er].q || []).push(arguments) }, s[er].l = 1 * new Date();
+    s[er].on = function (event, callback) { s[er].listeners = s[er].listeners || {}; (s[er].listeners[event] = s[er].listeners[event] || []).push(callback); };
+    var a = e.createElement(n), m = e.getElementsByTagName(n)[0];
+    a.async = 1; a.src = d; m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('d7e8ac93b82147')
+</script>
 <style>
   .join-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
   .join-card { padding: 26px; border: 1px solid var(--rule-soft); border-radius: 10px; background: var(--bg-raised); display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
   .join-card h2 { font-size: 1.7rem; }
   .join-card p { margin: 0; color: var(--muted); }
   .join-card .btn { margin-top: auto; }
+  .signup { max-width: 640px; scroll-margin-top: 80px; }
 </style>
