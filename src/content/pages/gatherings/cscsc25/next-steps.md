@@ -6,7 +6,7 @@ notion_edited: "2025-11-01"
 icon: "🪜"
 ---
 
-<div class="standfirst">
+<div class="standfirst source">
 
 *Community brainstorm outcomes from CSCSC25 follow-up discussions*
 
