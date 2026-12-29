@@ -7,6 +7,7 @@ excerpt: "We depend on more people than ever, and meet almost none of them. What
 reading_time: "7 min read"
 authors: ["pavel-chvykov"]
 image: "/media/blog/connected-to-everyone-in-relation-with-no-one.webp"
+image_ratio: "16 / 9"
 image_credit: "Quentin Massys, The Moneylender and His Wife (1514, detail), public domain, via Wikimedia Commons"
 image_source: "https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
 ---
@@ -45,7 +46,7 @@ So what happens when somebody who already feels like a self-contained individual
 
 It may depend on who sat down. Even one short mindfulness exercise seems to [make people less helpful](https://pubmed.ncbi.nlm.nih.gov/34705576) if they see themselves as independent, and more helpful if they see themselves as part of others. So part of the context for a practice is what we already take ourselves to be when we sit down - and if I'm right, the checkout has been teaching us that for years.
 
-On the whole, though, meditating [doesn't reliably make people feel more connected](https://pmc.ncbi.nlm.nih.gov/articles/PMC5799363/). And yet two weeks of practising alone with a phone app [can make people less lonely](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397548/), and even get them talking to more people - as long as they are learning to accept what they find in their experience. When they only learned to watch it, their days didn't change like that. So sitting alone can open the door, just not reliably, and it seems to matter what exactly is practised.
+On the whole, though, [not just any meditation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5799363/) will make people feel more connected. And yet two weeks of practising alone with a phone app [can make people less lonely](https://pmc.ncbi.nlm.nih.gov/articles/PMC6397548/), and even get them talking to more people - as long as they are learning to accept what they find in their experience. When they only learned to watch it, their days didn't change like that. So sitting alone can open the door, just not reliably, and it seems to matter what exactly is practised.
 
 ## A counterweight for this world
 

@@ -87,7 +87,7 @@ export function enhance(html: string, opts: { mapHeadings?: boolean } = {}): { h
     const map = `<nav class="section-map" aria-label="Sections on this page">${sections
       .map((s) => `<a href="#${s.id}"${s.theme ? ` data-theme-id="${s.theme}"` : ""}>${s.theme ? `<span class="glyph" aria-hidden="true"></span>` : s.mark ? `<span class="mark" aria-hidden="true" style="--mark:${markUrl(s.mark)}"></span>` : ""}${s.n ? `<span class="num">${s.n}</span>` : ""}<span class="t">${s.title}</span></a>`)
       .join("")}</nav>`;
-    const sf = html.match(/^\s*<div class="standfirst">[\s\S]*?<\/div>\n?/);
+    const sf = html.match(/^\s*<div class="standfirst(?: source)?">[\s\S]*?<\/div>\n?/);
     html = sf ? html.replace(sf[0], sf[0] + map + "\n") : map + "\n" + html;
   }
   return { html, hasMap };

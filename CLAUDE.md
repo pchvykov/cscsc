@@ -11,7 +11,7 @@ Astro static site (pinned `astro` in package.json). `npm install`, then `npm run
 
 ## Writing content: the building blocks
 Markdown for text. For anything more, use these few HTML wrappers (leave a blank line inside each so Markdown still works) - nothing else, so every page looks like the same site:
-- `<div class="standfirst">` - the opening line of a page, set large.
+- `<div class="standfirst">` - the opening line of a page, set large. On a blog post it holds where the post comes from (the call, who was there) and is set small and italic; for such a line on another page write `<div class="standfirst source">`.
 - `<section class="panel">` starting with a `##` heading - a titled section.
 - `<aside class="note">` - a short aside to the main text.
 - `<div class="columns" style="--cols:1fr 1fr">` with `<div class="col">` children - side by side; put `<div class="card-box">` in each col for a grid of parallel items.

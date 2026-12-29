@@ -19,7 +19,7 @@ const description = p.data.excerpt ?? summarize(p.body);
 const ld = postLd({ title: p.data.title, date: p.data.date, description, image: p.data.image, authors: authors.map((a) => a!.data.name), path: `/blog/${p.id}/` });
 const meta = [fmtDate(p.data.date, { day: "numeric", month: "long", year: "numeric" }), authors.map((a) => a!.data.name).join(", "), p.data.reading_time].filter(Boolean).join(" · ");
 ---
-<Page title={p.data.title} cover={p.data.image} coverCredit={p.data.image_credit} coverSource={p.data.image_source} image={p.data.image} description={description} ogType="article" jsonLd={ld} crumbs={[{ label: "Blog", href: "/blog/" }, ...(p.data.category ? [{ label: p.data.category, href: "/blog/" }] : [])]} local={false} kind="post">
+<Page title={p.data.title} cover={p.data.image} coverRatio={p.data.image_ratio} coverCredit={p.data.image_credit} coverSource={p.data.image_source} image={p.data.image} description={description} ogType="article" jsonLd={ld} crumbs={[{ label: "Blog", href: "/blog/" }, ...(p.data.category ? [{ label: p.data.category, href: "/blog/" }] : [])]} local={false} kind="post">
   <Fragment slot="aside">
     <dl>
       <dt>Published</dt><dd>{fmtDate(p.data.date, { day: "numeric", month: "long", year: "numeric" })}</dd>
